@@ -39,7 +39,7 @@ jobs:
         files: package/fs_main.exe
       
     - name: Upload a Build Artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v6
       with:
         name: "fss-${{ steps.short-sha.outputs.sha }}"
         path: package/
@@ -54,7 +54,7 @@ jobs:
       id: short-sha
       
     - name: Download a Build Artifact
-      uses: actions/download-artifact@v3
+      uses: actions/download-artifact@v7
       with:
         name: "fss-${{ steps.short-sha.outputs.sha }}"
         path: package/
